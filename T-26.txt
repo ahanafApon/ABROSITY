@@ -1,0 +1,3 @@
+Card Serial: T-26
+Feature: University Applicant - View Required Documents
+Description: As a University Applicant I want to view required documents so that I can update my information.
