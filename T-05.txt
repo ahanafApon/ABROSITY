@@ -1,0 +1,3 @@
+Card Serial: T-05
+Feature: System Administrator - Update scholarship information
+Description: As a system administrator, I want to update scholarship information so that students can find relevant funding oppurtunities.
