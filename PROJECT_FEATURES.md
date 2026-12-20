@@ -1,4 +1,7 @@
 # Implemented Features
+## T-02 View the Admin Dashboard
+As a system administrator, i want to view the admin dashboard so that i can access system management functions.
+![Admin Dashboard](AdminDashboard.png)
 ## T-38 University Applicant Login
 As a University Applicant I want to login.
 ![Applicant Login](applicant-login.png)
