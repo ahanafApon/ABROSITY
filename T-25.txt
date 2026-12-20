@@ -1,0 +1,4 @@
+Card Serial: T-25
+Feature: Educational Consultant - Search and Compare Universities
+Description: As an Educational Consultant I want to search and compare universities so that I can help students select suitable 
+universities.

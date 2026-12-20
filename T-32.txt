@@ -1,0 +1,4 @@
+Card Serial: T-32
+Feature: Educational Consultant - Assist Students with Application Preparation
+Description: As an Educational Consultant I want to assist students with application preparation so that I can help students 
+organize their applications.
