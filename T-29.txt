@@ -1,0 +1,4 @@
+Card Serial: T-29
+Feature: Educational Consultant - View Admission and Scholarship Requirements
+Description: As an Educational Consultant I can view admission and scholarship requirements so that I can provide relevant 
+guidance.

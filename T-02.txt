@@ -1,0 +1,3 @@
+Card Serial: T-02
+Feature: System Administrator - View the admin dashboard
+Description: As a system administrator, i want to view the admin dashboard so that i can access system management functions.
