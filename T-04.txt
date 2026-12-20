@@ -1,0 +1,3 @@
+Card Serial: T-04
+Feature: System Administrator - View and Search University Records
+Description: As a system administrator, I want to view and search university records so that I can locate information that needs maintenance.
