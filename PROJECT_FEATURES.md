@@ -1,1 +1,21 @@
 # Implemented Features
+## T-38 University Applicant Login
+As a University Applicant I want to login.
+![Applicant Login](applicant-login.png)
+## T-26 View Required Documents
+As a University Applicant I want to view required documents so that I can update my information.
+![Required Documents](required-documents.png)
+## T-27 Upload Application Documents
+As a University Applicant I want to upload application documents so that I can upload application documents.
+![Upload Application Documents](upload-documents.png)
+## T-28 View Application Deadlines
+As a University Applicant I want to view application deadlines so that I can keep my required documents organized.
+![View Application Deadlines](deadlines.png)
+## T-25 Search and Compare Universities
+![Search and Compare Universities](consultant-compare.png)
+## T-29 View Admission and Scholarship Requirements
+As an Educational Consultant I can view admission and scholarship requirements so that I can provide relevant guidance.
+![Admission and Scholarship Requirements](sabikunnahar-requirements.png)
+## T-32 Assist Students with Application Preparation
+As an Educational Consultant I want to assist students with application preparation so that I can help students organize their applications.
+![Application Preparation](sabikunnahar-application-prep.png)
