@@ -1,0 +1,3 @@
+Card Serial: T-17
+Feature: Save favourite university
+Description: As a Student I want to save favourite university so that i can revisit my preferred option.

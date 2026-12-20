@@ -1,0 +1,3 @@
+Card Serial: T-18
+Feature: View health and safety guidance.
+Description: As a Student I want to view health and safety guidance so that i can prepare for living abroad.
