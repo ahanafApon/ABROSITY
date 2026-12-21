@@ -11,6 +11,10 @@ As a system administrator, I want to view and search university records so that 
 ## T-05 Update Scholarship Information
 As a system administrator, I want to update scholarship information so that students can find relevant funding oppurtunities.
 ![Scholarship Information](update-scholarship-info.png)
+## T-10 Sing into portal 
+As a student I want to Log in with my credentials so that I can securely access my account.>
+![Sign into portal](Sign Into Portal.png)
+
 ## T-38 University Applicant Login
 As a University Applicant I want to login.
 ![Applicant Login](applicant-login.png)
@@ -31,3 +35,9 @@ As an Educational Consultant I can view admission and scholarship requirements s
 ## T-32 Assist Students with Application Preparation
 As an Educational Consultant I want to assist students with application preparation so that I can help students organize their applications.
 ![Application Preparation](sabikunnahar-application-prep.png)
+## T-11 Create an account
+Student-As a student, I want to create an account so that I can access the platform. >
+![Create Account](Create an account.png)
+## T-11 View student profile details
+Student- As a student I want View my profile details to so that I can check my personal and academic information . >
+![Student Dashboard](Dashboard.png)

@@ -1,0 +1,2 @@
+Card Serial: T-12 Feature: Student - View the student Dashboard
+As a student I want View my profile details to so that I can check my personal and academic information.
