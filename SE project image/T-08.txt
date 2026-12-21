@@ -1,0 +1,3 @@
+Card Serial: T-08
+Feature: Visa and admission guidance.
+Description: As a Student I want to view visa and admission guidance so that i can prepare for studing adroad.
