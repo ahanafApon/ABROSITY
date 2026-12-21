@@ -2,6 +2,15 @@
 ## T-02 View the Admin Dashboard
 As a system administrator, i want to view the admin dashboard so that i can access system management functions.
 ![Admin Dashboard](AdminDashboard.png)
+## T-03 Add University Information
+As a system administrator, I want to Add university information so that I can expand the available university database. 
+![Add University](add-university.png)
+## T-04 View and Search University Records
+As a system administrator, I want to view and search university records so that I can locate information that needs maintenance.
+![University Records](university-records.png)
+## T-05 Update Scholarship Information
+As a system administrator, I want to update scholarship information so that students can find relevant funding oppurtunities.
+![Scholarship Information](update-scholarship-info.png)
 ## T-38 University Applicant Login
 As a University Applicant I want to login.
 ![Applicant Login](applicant-login.png)
